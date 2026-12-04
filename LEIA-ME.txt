@@ -1,0 +1,23 @@
+B2NEX — SITE COM QUATRO PÁGINAS E DIAGNÓSTICOS INTERATIVOS
+
+Abra index.html no navegador (ou publique a pasta inteira em uma hospedagem estática).
+
+Páginas:
+- index.html: página inicial
+- internet.html: diagnóstico interativo de Internet Empresarial
+- cloud.html: diagnóstico interativo de Cloud Computing
+- cyber.html: diagnóstico interativo de Cibersegurança
+
+Como funciona:
+- Os cards de serviços na página inicial abrem a página correspondente.
+- As abas superiores permitem alternar entre Internet, Cloud e Cibersegurança.
+- Cada serviço tem duas perguntas funcionais, seleção de alternativas, avanço e retorno.
+- Ao concluir, aparece um resumo das respostas e uma chamada para contato.
+- O botão de refazer reinicia o diagnóstico.
+- O botão Falar com a B2Nex leva à seção de contato da página inicial.
+
+Arquivos principais:
+- style.css / script.js: página inicial
+- service.css / service.js: páginas e fluxos interativos dos três serviços
+
+Observação: algumas imagens decorativas da página inicial podem depender de arquivos de mídia originais que não estavam no pacote anterior. Os fluxos interativos funcionam sem essas imagens.
